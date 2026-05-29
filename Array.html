@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- jQuery library -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>JavaScript</title>
+
+    <style>
+        .col{
+            border: 2px solid cadetblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+    <div class="row"> 
+    <div class="col">
+    <script>
+        document.write("Array Loop<br>")
+        var array = [1, 2, 3, 4, 5];
+        for (var i = 0; i < array.length; i++) {
+            document.write(array[i] + "<br>");
+        }
+        document.write("Loop for array<br>")
+        for (var i in array) {
+            document.write(array[i] + "<br>");
+        }
+        document.write("<br> Array Concat<br>")
+        var array1 = ["Khulna","Borishal","Chittagong","Sylhet"];
+        var array2 = ["Dinajpur","Rangpur","Bogura","Dhaka","Rajshahi"];
+        var array3 = array1.concat(array2);
+        document.write(array3);
+
+        document.write("<br>Array From<br>")
+        var str = "Hello World";
+        var array4 = Array.from(str);
+        document.write(array4);
+        document.write("<br>")
+        for (var i in array4) {
+            document.write(array4[i] + "<br>");
+        }
+    </script>
+    </div>
+    <div class="col">
+        <script>
+                document.write("Array From<br>")
+                var array5 = [1, 2, 3, 4, 5];
+                var array6 = Array.from(array5, function(x) {return x * 2;});
+                document.write(array6);
+                document.write ("<br>Array Filter<br>")
+
+                var array7 = array5.filter(function(x){return 3<x;})
+                document.write(array7);
+
+                document.write("<br>Array Map<br>");
+                var array8 = array5.map(function(x){return x * 2;});
+                document.write(array8);
+
+                document.write("<br>Array Reduce<br>");
+                var array9 = array5.reduce(function(x,y){return x + y;});
+                document.write(array9);
+
+                document.write("<br>Array Sort<br>");
+                var array10 = array5.sort(function(x,y){return x - y;});
+                document.write(array10);
+
+                document.write("<br>Array Reverse<br>");
+                var array11 = array5.reverse();
+                document.write(array11);
+
+                document.write("<br>Array Join<br>");
+                var array12 = array5.join(" ");
+                document.write(array12);
+
+                document.write("<br>Array Slice<br>");
+                var array13 = array5.slice(1,3);
+                document.write(array13);
+
+                document.write("<br>Array Splice<br>");
+                var array14 = array5.splice(1,3);
+                document.write(array14);
+
+                document.write("<br>Array Push<br>");
+                array5.push(6);
+                document.write(array5);
+
+                document.write("<br>Array Pop<br>");
+                array5.pop();
+                document.write(array5);
+
+                document.write("<br>Array Shift<br>");
+                var array17 = array5.shift();
+                document.write(array17);
+
+                document.write("<br>Array Unshift<br>");
+                var array18 = array5.unshift(0);
+                document.write(array18);
+
+                document.write("<br>Array IndexOf<br>");
+                var array19 = array5.indexOf(3);
+                document.write(array19);
+        </script>
+    </div>
+    <div class="col">
+        <script>
+            document.write("Array FindIndex<br>");
+            var array20 = [11, 22, 30, 45, 57, 60];
+            var array21 = array20.findIndex(function(x){return x > 30;});
+            document.write(array21);
+
+            document.write("<br>Array Find<br>");
+            var array22 = [11, 22, 30, 45, 57, 60];
+            var array23 = array22.find(function(x){return x > 30;});
+            document.write(array23);
+
+            document.write("<br>Array Every<br>");
+            var array24 = [11, 22, 30, 45, 57, 60];
+            var array25 = array24.every(function(x){return x > 30;});
+            document.write(array25);
+
+            document.write("<br>Array Some<br>");
+            var array26 = [11, 22, 30, 45, 57, 60];
+            var array27 = array26.some(function(x){return x > 30;});
+            document.write(array27);
+
+            document.write("<br>Array Fill<br>");
+            var array28 = [11, 22, 30, 45, 57, 60];
+            var array29 = array28.fill(0, 2, 4);
+            document.write(array29);
+
+            document.write("<br>Array Keys<br>");
+            var array30 = [11, 22, 30, 45, 57, 60];
+            var array31 = Object.keys(array30);
+            document.write(array31);
+
+            document.write("<br>Array Values<br>");
+            var array32 = [11, 22, 30, 45, 57, 60];
+            var array33 = Object.values(array32);
+            document.write(array33);
+
+            document.write("<br>Array Entries<br>");
+            var array34 = [11, 22, 30, 45, 57, 60];
+            var array35 = Object.entries(array34);
+            document.write(array35);
+
+            document.write("<br>Array At<br>");
+            var array36 = [11, 22, 30, 45, 57, 60];
+            var array37 = array36.at(2);
+            document.write(array37);
+
+            document.write("<br>Array At<br>");
+            var array38 = [11, 22, 30, 45, 57, 60];
+            var array39 = array36.at(-2);
+            document.write(array39);
+
+            document.write("<br>Array At<br>");
+            var array40 = [11, 22, 30, 45, 57, 60];
+            var array41 = array36.at(-1);
+            document.write(array41);
+
+            document.write("<br>Array ForEach Loop<br>");
+            var array42 = [11, 22, 30, 45, 57, 60];
+            array42.forEach(function(x){document.write(x+"<br>");});
+        </script>
+    </div>
+    <div class="col">
+        <script>
+            document.write("Array Map Loop<br>");
+            var array43 = [11, 22, 30, 45, 57, 60];
+            var array44 = array43.map(function(x){return x*2;});
+            document.write(array44);
+
+            document.write("<br>Array Includes<br>");
+            var array45 = [11, 22, 30, 45, 57, 60];
+            var array46 = array45.includes(30);
+            document.write(array46);
+
+            document.write("<br>String Methods ----- <br>toUpperCase<br>");
+            var string1 = "Hello World";
+            var string2 = string1.toUpperCase();
+            document.write(string2);
+
+            document.write("<br>toLowerCase<br>");
+            var string3 = "Hello World";
+            var string4 = string3.toLowerCase();
+            document.write(string4);
+
+            document.write("<br>charAt<br>");
+            var string5 = "Hello World";
+            var string6 = string5.charAt(0);
+            document.write(string6);
+
+            document.write("<br>charCodeAt<br>");
+            var string7 = "Hello World";
+            var string8 = string7.charCodeAt(0);
+            document.write(string8);
+
+            document.write("<br>indexOf<br>");
+            var string9 = "Hello World";
+            var string10 = string9.indexOf("o");
+            document.write(string10);
+
+            document.write("<br>lastIndexOf<br>");
+            var string11 = "Hello World";
+            var string12 = string11.lastIndexOf("o");
+            document.write(string12);
+
+            document.write("<br>slice<br>");
+            var string13 = "Hello World";
+            var string14 = string13.slice(0, 5);
+            document.write(string14);
+
+            document.write("<br>substring<br>");
+            var string15 = "Hello World";
+            var string16 = string15.substring(0, 5);
+            document.write(string16);
+
+            document.write("<br>split<br>");
+            var string17 = "Hello,World";
+            var string18 = string17.split(",");
+            document.write(string18);
+
+            document.write("<br>replace<br>");
+            var string19 = "Hello World";
+            var string20 = string19.replace("Hello", "Hi");
+            document.write(string20);
+
+            document.write("<br>trim<br>");
+            var string21 = "   Hello World   ";
+            var string22 = string21.trim();
+            document.write(string22);
+
+            document.write("<br>concat<br>");
+            var string23 = "Hello ";
+            var string24 = "World";
+            var string25 = string23.concat(string24);
+            document.write(string25);
+        </script>
+    </div>
+    </div>
+</div>
+</body>
+</html>
